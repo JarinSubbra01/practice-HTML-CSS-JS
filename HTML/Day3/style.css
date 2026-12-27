@@ -1,0 +1,18 @@
+.first{
+    font-style: italic;
+    color: purple;
+}
+
+#second{
+    background-color: aqua;
+}
+
+#burger{
+ font-style: oblique;
+    color: rgb(255, 185, 127);
+
+}
+
+div{
+    color: blue;
+}
